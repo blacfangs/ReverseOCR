@@ -32,4 +32,4 @@ never been run with the weights. It executes code from that repository; check it
 - Tested only on synthetic font-rendered samples, not real handwriting.
 
 ## Credits
-Caveat font: SIL Open Font License (assets/OFL.txt). PyMuPDF is AGPL-3.0 or commercial;
+Caveat font: SIL Open Font License (assets/OFL.txt). PyMuPDF is AGPL-3.0 or commercial
